@@ -1,0 +1,98 @@
+﻿  pixels shit.cpp
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(11,42): warning C4244: 'argument': conversion from 'float' to '_Ty', possible loss of data
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(11,42): warning C4244:         with
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(11,42): warning C4244:         [
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(11,42): warning C4244:             _Ty=int
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(11,42): warning C4244:         ]
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(11,38): warning C4244: 'argument': conversion from 'float' to '_Ty', possible loss of data
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(11,38): warning C4244:         with
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(11,38): warning C4244:         [
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(11,38): warning C4244:             _Ty=int
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(11,38): warning C4244:         ]
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(12,12): warning C4244: 'return': conversion from 'int' to 'float', possible loss of data
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(23,62): warning C4244: 'argument': conversion from 'float' to '_Ty', possible loss of data
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(23,62): warning C4244:         with
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(23,62): warning C4244:         [
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(23,62): warning C4244:             _Ty=int
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(23,62): warning C4244:         ]
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(24,63): warning C4244: 'argument': conversion from 'float' to '_Ty', possible loss of data
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(24,63): warning C4244:         with
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(24,63): warning C4244:         [
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(24,63): warning C4244:             _Ty=int
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(24,63): warning C4244:         ]
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(41,94): warning C4244: 'argument': conversion from 'const T' to 'T', possible loss of data
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(41,94): warning C4244:         with
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(41,94): warning C4244:         [
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(41,94): warning C4244:             T=unsigned int
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(41,94): warning C4244:         ]
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(41,94): warning C4244:         and
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(41,94): warning C4244:         [
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(41,94): warning C4244:             T=float
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(41,94): warning C4244:         ]
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(41,83): warning C4244: 'argument': conversion from 'const T' to 'T', possible loss of data
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(41,83): warning C4244:         with
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(41,83): warning C4244:         [
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(41,83): warning C4244:             T=unsigned int
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(41,83): warning C4244:         ]
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(41,83): warning C4244:         and
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(41,83): warning C4244:         [
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(41,83): warning C4244:             T=float
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(41,83): warning C4244:         ]
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(86,50): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(86,50): warning C4244:         with
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(86,50): warning C4244:         [
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(86,50): warning C4244:             T=float
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(86,50): warning C4244:         ]
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(86,39): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(86,39): warning C4244:         with
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(86,39): warning C4244:         [
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(86,39): warning C4244:             T=float
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(86,39): warning C4244:         ]
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(104,48): warning C4244: 'argument': conversion from 'float' to '_Ty', possible loss of data
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(104,48): warning C4244:         with
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(104,48): warning C4244:         [
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(104,48): warning C4244:             _Ty=int
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(104,48): warning C4244:         ]
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(104,38): warning C4244: 'argument': conversion from 'float' to '_Ty', possible loss of data
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(104,38): warning C4244:         with
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(104,38): warning C4244:         [
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(104,38): warning C4244:             _Ty=int
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(104,38): warning C4244:         ]
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(132,58): warning C4244: 'argument': conversion from 'const T' to 'T', possible loss of data
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(132,58): warning C4244:         with
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(132,58): warning C4244:         [
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(132,58): warning C4244:             T=unsigned int
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(132,58): warning C4244:         ]
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(132,58): warning C4244:         and
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(132,58): warning C4244:         [
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(132,58): warning C4244:             T=float
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(132,58): warning C4244:         ]
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(132,43): warning C4244: 'argument': conversion from 'const T' to 'T', possible loss of data
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(132,43): warning C4244:         with
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(132,43): warning C4244:         [
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(132,43): warning C4244:             T=unsigned int
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(132,43): warning C4244:         ]
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(132,43): warning C4244:         and
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(132,43): warning C4244:         [
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(132,43): warning C4244:             T=float
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(132,43): warning C4244:         ]
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(136,84): warning C4244: 'argument': conversion from 'const T' to 'T', possible loss of data
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(136,84): warning C4244:         with
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(136,84): warning C4244:         [
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(136,84): warning C4244:             T=unsigned int
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(136,84): warning C4244:         ]
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(136,84): warning C4244:         and
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(136,84): warning C4244:         [
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(136,84): warning C4244:             T=float
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(136,84): warning C4244:         ]
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(136,69): warning C4244: 'argument': conversion from 'const T' to 'T', possible loss of data
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(136,69): warning C4244:         with
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(136,69): warning C4244:         [
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(136,69): warning C4244:             T=unsigned int
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(136,69): warning C4244:         ]
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(136,69): warning C4244:         and
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(136,69): warning C4244:         [
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(136,69): warning C4244:             T=float
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(136,69): warning C4244:         ]
+E:\some_shit_i_made\pixels shit\pixels shit.cpp(158,17): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+  pixels shit.vcxproj -> E:\some_shit_i_made\pixels shit\x64\Debug\pixels shit.exe
